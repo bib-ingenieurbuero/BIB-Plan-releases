@@ -1,5 +1,8 @@
 # BIB Lito für Windows – Downloads
 
+> **Hinweis:** Diese Ablage enthält die Arbeitsfassung, mit der das Ingenieurbüro selbst arbeitet. Sie ist nicht für
+> Dritte bestimmt und wird ohne Zusagen bereitgestellt. Sicherheitslücken bitte an sicherheit@ing-bassam.de melden.
+
 Hier stehen die fertigen Versionen von **BIB Lito für Windows**, der Büroversion der iPhone-App „BIB Lito“
 (Beweissicherung, Mängel und Tickets) der Bassam Ingenieurbüro für Bauwesen GmbH.
 Die neueste Version steht immer unter **[Releases → Latest](../../releases/latest)**.
